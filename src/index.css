@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import "tailwindcss";
+
+
+@theme {
+  /* font */
+  --font-body: "Inter", sans-serif;
+  --font-family: "DM Sans", sans-serif;
+  /* color */
+  --color-primary: #3a0f34;
+  --color-text-color:#eaaa00;
+  --color-bg-color:#f3f3f3;
+  --color-white:#fff;
+  --color-heading-color:#eaaa00;
+  --color-border-color:#d6d6d6d5;
+}
+
+@layer base{
+    body{
+        background: #e9edf0;
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;    
+        font-family: var(--font-body);
+        text-transform: capitalize;
+        
+        
+    }
+    img{
+        width: 100%;
+    }
+    h1,h2,h3{
+        color: var(--color-heading-color);
+        font-family: var(--font-family);
+    }
+    
+
+    input,button,select,textarea{
+        outline: none;
+        border: none;
+    }
+    
+    
+    
+}
+@layer components{
+    .container {
+        @apply flex items-center justify-around px-3.5 py-0 
+        
+        /* max-width: 1350px;
+        width: 90%;
+        margin: auto; */
+
+        /* ّّّّّّّّّّّّّ& w-3/4 mx-auto  دى الى انا شغال بيها  &ّّّّّّّّّّّّّّّ*/ 
+         
+        /* عشان اجيب الكونتينر فى النص يبقى فى مسافة يمين وشمال */
+    } 
+    .form {
+        @apply w-lg border border-primary rounded-4xl flex justify-end
+        bg-mist-200
+    }
+    .icon{
+        @apply cursor-pointer relative 
+    }
+    .cart{
+        @apply absolute -top-1.25 -right-2.5 bg-primary text-white rounded-full w-5 h-5 text-center text-sm
+    }
+    .NavLink.active{
+        @apply border border-heading-color  text-lg rounded-2xl
+    }
+    .swiper-slide{
+        @apply text-center text-[18px]  flex justify-center items-center   
+    }
+    .btn_main{
+        @apply py-2.5 px-4.5 rounded-3xl cursor-pointer bg-primary text-white flex gap-2.5 items-center w-max
+        hover:bg-heading-color hover:shadow-lg hover:shadow-heading-color/50 duration-300
+    }  
+    
+}
+
+
+/* @theme	تعريف ألوان / Fonts / قيم Theme لـ Tailwind
+@layer base	القواعد الأساسية لـ body, h1, p...
+@layer components	Components/classes قابلة لإعادة الاستخدام
+@layer utilities	Utilities مخصصة صغيرة */;
