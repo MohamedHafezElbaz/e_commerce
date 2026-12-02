@@ -1,4 +1,5 @@
 import './index.css'
+import './responsive.css'
 import App from './App.tsx'
 import React from 'react'
 import { createRoot } from 'react-dom/client'

@@ -86,8 +86,8 @@ const ProductDetails = () => {
   return (
     <PageTransition key={product.id}>
       <div>
-        <article className=" container items-center content-between mx-auto w-3/4 max-w-350 ">
-          <div className="w-[40%] ">
+        <article className="product-details-layout mx-auto grid w-3/4 max-w-350 items-center gap-10 py-10">
+          <div className="product-gallery">
             <img src={product.images[0]} id="bigImage" alt={product.title} />
             <div className="flex content-between  ">
               {product.images.map((image, index) => (
@@ -107,7 +107,7 @@ const ProductDetails = () => {
             </div>
           </div>
 
-          <div className="w-[58%] text-primary ">
+          <div className="product-info text-primary">
             <h1 className="text-2xl font-bold">{product.title}</h1>
 
             <div

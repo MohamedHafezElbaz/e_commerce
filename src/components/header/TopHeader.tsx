@@ -12,9 +12,9 @@ const TopHeader = () => {
   return (
     <header>
 
-        <div className="container ">
+        <div className="site-header-inner">
             {/* container عشان يخلى فى مسافة من اليمين والشمال */}
-            <Link className="w-40 " to="/"> <img src={Logo} alt="" /></Link>
+            <Link className="site-logo" to="/"> <img src={Logo} alt="Hafez Store" /></Link>
             {/* ده كده اللوجو الى عالشمال */}
 
                 <SearchBox/>           

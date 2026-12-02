@@ -71,7 +71,7 @@ const SearchBox = () => {
   };
 
   return (
-    <div className="relative">
+    <div className="search-box relative">
       <form onSubmit={handleSubmit} className="form flex">
         <input
           type="search"

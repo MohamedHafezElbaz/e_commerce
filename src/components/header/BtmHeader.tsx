@@ -55,11 +55,11 @@ const isList = openPath === pathname;
 
 
   return (
-    <header className="relative z-50 bg-primary flex items-center justify-between h-10">
+    <header className="bottom-header relative z-50 bg-primary flex items-center justify-between h-10">
       {/* عشان اثبت القايمة فوق الصور relative z-50  */}
-        <nav className="flex items-center gap-48">
+        <nav className="bottom-nav flex items-center">
 
-            <div ref={categoryMenuRef} className="h-full w-55 relative ml-32  ">
+            <div ref={categoryMenuRef} className="category-menu h-full w-55 relative">
 
                 <div className="flex justify-between items-center gap-2 cursor-pointer py-0 px-4 " onClick={()=>{setOpenPath(isList ? null : pathname)}}>
                     <IoIosMenu className="text-white" />
@@ -83,7 +83,7 @@ const isList = openPath === pathname;
 
             </div>
 
-            <div className="flex">
+                <div className="primary-links flex">
                 {navLinks.map((item) => (
                     <NavLink className=" NavLink h-full flex items-center px-6 py-0 text-white hover:text-heading-color" key={item.title} to={item.Link}>{item.title}</NavLink>
                 ))}
@@ -92,7 +92,7 @@ const isList = openPath === pathname;
             
         </nav>
 
-        <div className="flex items-center gap-3 mr-7">
+        <div className="account-links flex items-center gap-3 mr-7">
             <Link className="text-white text-2xl" to={""} ><GoSignIn /></Link>
             <Link className="text-white mr-28 text-2xl" to={""}><FaUserPlus /></Link>
         </div>

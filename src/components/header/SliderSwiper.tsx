@@ -17,7 +17,7 @@ import SliderTest from "./SliderTest";
 function SliderSwiper() {
   return (
     <>
-      <div className="relative mt-7 mb-20 w-3/4 mx-auto">
+      <div className="hero-slider relative mt-7 mb-20 w-3/4 mx-auto">
         <div>
           <Swiper
             spaceBetween={30}
@@ -31,7 +31,7 @@ function SliderSwiper() {
             }}
             navigation={true}
             modules={[Autoplay, Pagination, Navigation]}
-            className="mySwiper  h-125"
+            className="mySwiper hero-swiper h-125"
           >
             <SwiperSlide>
               <SliderTest
